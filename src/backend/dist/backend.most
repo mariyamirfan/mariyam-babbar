@@ -1,0 +1,19 @@
+// Version: 1.0.0
+type ContactMessage__139940291 =
+  {
+    email : Text;
+    message : Text;
+    name : Text;
+    subject : Text;
+    timestamp : Int
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+actor {
+  stable messages :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?ContactMessage__139940291]];
+      var elementIndex : Nat__490723111
+    }
+};

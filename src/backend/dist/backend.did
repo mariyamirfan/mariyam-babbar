@@ -1,0 +1,13 @@
+type ContactMessage = 
+ record {
+   email: text;
+   message: text;
+   name: text;
+   subject: text;
+   timestamp: int;
+ };
+service : {
+  getContactMessages: () -> (vec ContactMessage) query;
+  storeContactMessage: (name: text, email: text, subject: text, message:
+   text) -> ();
+}
